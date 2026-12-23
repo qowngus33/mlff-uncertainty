@@ -32,7 +32,7 @@ def test(model_name, file_path, device):
     likelihood = gpytorch.likelihoods.GaussianLikelihood().to(device)
     likelihood.load_state_dict(checkpoint["likelihood_state_dict"])
 
-    model = GPRegressionModel(train_x, train_y, likelihood).to(device)
+    model = GPRegressionModel(None, train_x, train_y, likelihood).to(device)
     model.load_state_dict(checkpoint["model_state_dict"], strict=False)
 
     likelihood.eval()

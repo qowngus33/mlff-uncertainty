@@ -1,6 +1,8 @@
-torch
-torch_geometric
+torch==2.8.0
+torch_geometric==2.8.1
 ase
 pandas
-gpytorch
+gpytorch==1.15.2
 tensorboard
+numpy
+scikit-learn

@@ -56,7 +56,7 @@ def train(model_name, file_path, device):
     
     # setup model    
     likelihood = gpytorch.likelihoods.GaussianLikelihood().to(device)
-    model = GPRegressionModel(train_x, train_y, likelihood).to(device)
+    model = GPRegressionModel(None, train_x, train_y, likelihood).to(device)
     mll = gpytorch.mlls.ExactMarginalLogLikelihood(likelihood, model)
 
     # setup train settings
